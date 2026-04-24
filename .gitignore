@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+venv/
+.env
+*.db
+token.json
+credentials.json
+
+# Node
+node_modules/
+.next/
+.env.local
+*.tsbuildinfo
+
+# General
+.DS_Store
+*.log
